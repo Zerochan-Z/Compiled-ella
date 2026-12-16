@@ -1,0 +1,11 @@
+[theme]
+# Midnight Pine & Warm Sage base for native widgets (tabs, sliders, inputs, dropdowns).
+# Streamlit reads this file from the folder you launch from, so start the app with:
+#     cd ella_app
+#     streamlit run main.py
+base = "dark"
+primaryColor = "#6FA886"
+backgroundColor = "#121516"
+secondaryBackgroundColor = "#1B2022"
+textColor = "#ECE9E2"
+font = "sans serif"
